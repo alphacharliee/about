@@ -72,7 +72,7 @@ These are directions I'm learning about and hope to investigate more deeply—no
 
 ## Background Beyond Code
 
-For the past decade, I've worked in international aviation law and institutional governance, supporting decision-making, regulatory work, and oversight processes at COCESNA. I hold a master's degree in International, Diplomatic & Consular Law and am currently pursuing a **Master's in Air Navigation Services Management at Universidad Complutense de Madrid (expected 2027)**.
+For the past decade, I've worked in international aviation law and institutional governance, supporting decision-making, regulatory work, and oversight processes at COCESNA. I hold a master's degree in International, Diplomatic & Consular Law and am currently pursuing a **Master's in Air Navigation Services Management at Universidad Politecnica de Madrid (expected 2027)**.
 
 Working around safety-critical aviation systems has shaped the way I think about accountability, reliability, and what happens when procedures don't work as intended.
 
