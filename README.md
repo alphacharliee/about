@@ -3,7 +3,7 @@
 **Independent AI Builder | Python, LLM Applications & Automation**  
 Based in Honduras, Central America.
 
-I'm a self-taught builder with a background in international law and aviation governance. About two years ago, I started learning to code with the help of AI. What began as curiosity turned into a habit: taking an idea, building a working prototype, breaking it, and figuring out how to make it better.
+I'm a self-taught builder with a background in international and aviation law. About two years ago, I started learning to code with the help of AI. What began as curiosity turned into a habit: taking an idea, building a working prototype, breaking it, and figuring out how to make it better.
 
 Outside my legal career, I've been experimenting with Python, language models, APIs, and practical tools for finance and everyday workflows. AI coding assistants are part of how I learn and build; I'm interested in understanding the systems I create, not just getting them to run.
 
